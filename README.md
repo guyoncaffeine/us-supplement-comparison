@@ -101,9 +101,9 @@ diet and budget. Get personalised picks with real Amazon.com prices.
 
 ---
 
-Wheysearch India -  https://wheysearch.com/en-ca/blog
+Wheysearch Canada -  https://wheysearch.com/en-ca/blog
 
-Wheysearch Canada - https://wheysearch.com/blog
+Wheysearch India - https://wheysearch.com/blog
 
 ---
 
