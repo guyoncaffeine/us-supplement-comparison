@@ -101,6 +101,12 @@ diet and budget. Get personalised picks with real Amazon.com prices.
 
 ---
 
+Wheysearch India -  https://wheysearch.com/en-ca/blog
+
+Wheysearch Canada - https://wheysearch.com/blog
+
+---
+
 *WheySarch is an Amazon.com affiliate site. We earn a small commission on 
 qualifying purchases at no extra cost to you. All prices fetched from Amazon.com 
 and may vary.*
